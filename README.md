@@ -107,16 +107,15 @@ O site não tem banco de dados e não armazena as respostas do formulário. Elas
 ```text
 Emilly-Decoracoes/
 ├── README.md
-└── Emilly_Decorações/
-    ├── index.html              # Estrutura e conteúdo
-    ├── style.css               # Estilos
-    ├── script.js               # Interações
-    ├── img/
-    │   ├── logo-emilly.png
-    │   ├── favicon-32.png
-    │   ├── favicon-512.png
-    │   ├── favicon.ico
-    │   └── apple-touch-icon.png
+├── index.html              # Estrutura e conteúdo
+├── style.css               # Estilos
+├── script.js               # Interações
+└── img/
+    ├── logo-emilly.png
+    ├── favicon-32.png
+    ├── favicon-512.png
+    ├── favicon.ico
+    └── apple-touch-icon.png
 ```
 
 ## Pendências
